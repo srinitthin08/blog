@@ -1,0 +1,11 @@
+{
+  "name": "techverse",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "ajv": "^8.12.0"
+  }
+}
